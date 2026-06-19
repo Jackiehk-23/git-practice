@@ -1,2 +1,6 @@
 version 1
+<<<<<<< HEAD
 branch B change
+=======
+branch A change
+>>>>>>> branch-a
